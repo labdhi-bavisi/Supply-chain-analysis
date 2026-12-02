@@ -2,7 +2,7 @@
 
 Which shipping services and regions should a fulfillment manager investigate first? This project uses historical DataCo order-item records to examine where shipping exceeded its scheduled duration and how recorded profit varied with delay.
 
-[View the Python notebook with charts and saved results](notebooks/Supply%20Chain%20Analysis.ipynb)
+[View my Python notebook with charts and saved results](./Supply%20Chain%20Analysis.ipynb)
 
 ## What I analyzed
 
