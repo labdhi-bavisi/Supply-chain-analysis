@@ -1,10 +1,20 @@
-# Supply-chain-analysis
-Analysis of shipping delays, delivery performance, and order profitability using the DataCo supply chain dataset**
-Business question: Which shipping modes and regions should the fulfillment team investigate first, and how does profitability vary across early, on-time, and late orders?
+# DataCo Supply Chain Analysis
 
-Finding: The dashboard shows that all 9,602 eligible First Class orders were recorded as late, compared with 57.31% across all eligible orders. First Class is the first service I would investigate by comparing its scheduled and actual shipping durations.
+Which shipping services and regions should a fulfillment manager investigate first? This project uses historical DataCo order-item records to examine where shipping exceeded its scheduled duration and how recorded profit varied with delay.
 
-Python: I profiled the order-item data, calculated delays at the order level, and compared delivery performance by region and shipping mode. The notebook also includes a Random Forest classification workflow.
+[View the Python notebook with charts and saved results](notebooks/Supply%20Chain%20Analysis.ipynb)
+
+## What I analyzed
+
+- Checked missing values and duplicate records, removed canceled shipments, and calculated the difference between actual and scheduled shipping time.
+- Compared delay patterns across regions and shipping modes, then examined whether those patterns varied by order month, weekday, and hour.
+- Analyzed profit by delay duration to explore how delivery performance and profitability were related.
+
+## Predictive analysis
+
+I trained a Random Forest to classify late-delivery risk at the order-item level. The saved evaluation reported **78% precision** and **75% recall** for late-risk items. These results are exploratory because category frequencies were calculated before the train/test split and items from the same order could appear in both sets.
+
+**Tools:** Python, pandas, NumPy, Matplotlib, seaborn, scikit-learn, and imbalanced-learn.
 
 Power BI: I built a two-page report. Delivery Performance shows late rates, monthly trends, and delay severity. Profitability compares sales, profit, and margin by delivery status and lets users explore product categories and customer segments.
 
